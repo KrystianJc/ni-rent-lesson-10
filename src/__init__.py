@@ -45,5 +45,5 @@ Highlights
 Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
-
+Krystian Jackiewicz - bug fixes, documentation improvements
 """
