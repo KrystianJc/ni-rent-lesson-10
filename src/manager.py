@@ -242,6 +242,11 @@ class Manager:
         -------
             float: The annual balance in PLN (total income minus total bills).
 
+        Example:
+        -------
+            >>> manager = Manager(parameters)
+            >>> manager.get_annual_balance(year=2023)
+
         """
         total_income = sum(
             transfer.amount_pln
